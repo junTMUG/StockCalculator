@@ -1,0 +1,19 @@
+# スクレイピング生データ（大容量）
+raw_stocks.json
+raw_stocks_*.json
+screening_results.json
+
+# 出力CSVと結果ファイル
+*.csv
+screening_output.txt
+scrape_raw_output.txt
+scrape_historical_output.txt
+
+# レガシースクリプト
+scrape_stocks.py
+refilter_results.py
+run_filter.bat
+
+# OS
+.DS_Store
+Thumbs.db
